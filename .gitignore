@@ -138,6 +138,9 @@ celerybeat.pid
 # Environments
 .env
 .venv
+.data
+.webui_secret_key
+*.pid
 env/
 venv/
 ENV/
